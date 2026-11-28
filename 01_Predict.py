@@ -7,7 +7,7 @@ Activity: Predict the Output
 """
 
 # What will be the final state of this list?
-prediction = "" # Example: ["bread", "milk", "eggs"]
+prediction = "['apples','bananas','carrots','milk']" # Example: ["bread", "milk", "eggs"]
 
 grocery_list = ["apples", "bananas"]
 
