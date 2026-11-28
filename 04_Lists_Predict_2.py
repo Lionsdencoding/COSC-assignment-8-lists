@@ -8,9 +8,9 @@ Activity: Predict the Output
 3.  Remember that list indexing starts at 0!
 """
 
-prediction_1 = "" # What will colors[1] be?
-prediction_2 = "" # What will colors[0] be?
-prediction_3 = "" # What will colors[-1] be?
+prediction_1 = "['green']" # What will colors[1] be?
+prediction_2 = "['red']" # What will colors[0] be?
+prediction_3 = "['yellow']" # What will colors[-1] be?
 
 colors = ["red", "green", "blue", "yellow"]
 
