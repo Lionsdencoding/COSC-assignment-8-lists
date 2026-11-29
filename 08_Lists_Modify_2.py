@@ -17,7 +17,7 @@ Your goal:
 movies = []
 
 # 2. Get input from the user
-favorite = input("what is your favorite movie?")
+favorite = input("what is your favorite movie?:")
 # 3. Add the user's input to the list
 movies.append(favorite)
 # --- END MODIFICATION ---
