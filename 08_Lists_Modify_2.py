@@ -14,12 +14,12 @@ Your goal:
 # --- MODIFY THE CODE BELOW ---
 
 # 1. Create an empty list called `movies`
-movies = ["The Matrix", "Finding Nemo", "The Lord of the Rings"]
+movies = []
 
 # 2. Get input from the user
-
+favorite = input("what is your favorite movie?")
 # 3. Add the user's input to the list
-
+movies.append(favorite)
 # --- END MODIFICATION ---
 
 print("Here is your list of movies:", movies)
