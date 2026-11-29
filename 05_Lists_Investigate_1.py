@@ -7,13 +7,13 @@ Activity: Investigate the Code
 
 Questions:
 1. What does the `sort()` method do to the `numbers` list? Does it create a new list or change the original?
-   # Your Answer Here
+   # The sort method rearragnes the elements in the list in an ascending order in place, modifying the original list
 
 2. What does the `reverse()` method do?
-   # Your Answer Here
+   # The reverse method flips the order of the elemtns in place(last is first, first is last), no new list is created
 
 3. What happens if you call `sort()` on a list that is already sorted?
-   # Your Answer Here
+   # if you call sort() on a already sorted list then nothing happens
 """
 
 numbers = [4, 1, 7, 3, 5]
