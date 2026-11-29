@@ -36,8 +36,8 @@ shopping_cart = []
 
 # 2. Start your loop here
 while True:
-    item = input("enter an item to add to the cart(or type 'finished'): ")
-    if item == 'finished'
+    item = input("enter an item to add to the cart(or type 'done'): ")
+    if item == 'done'
         break
 shopping_cart.append(item)
 # 6. Print the final list after the loop
