@@ -35,7 +35,11 @@ shopping_cart = []
 # --- YOUR CODE GOES BELOW ---
 
 # 2. Start your loop here
-
+while True:
+    item = input("enter an item to add to the cart(or type 'finished'): ")
+    if item == 'finished'
+        break
+shopping_cart.append(item)
 # 6. Print the final list after the loop
 print("\nYour final shopping cart is:")
 print(shopping_cart)
